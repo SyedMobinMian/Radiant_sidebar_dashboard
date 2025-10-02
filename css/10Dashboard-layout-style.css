@@ -1,0 +1,16 @@
+/* ============================= */
+/* Dashboard Layout Styles */
+/* ============================= */
+.dashboard {
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow: auto; /* Handle overflow for dashboard content */
+}
+
+

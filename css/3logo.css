@@ -1,0 +1,18 @@
+/* ============================= */
+/* Logo Styles */
+/* ============================= */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  width: 70px; /* Adjust as needed */
+  height: 55px; /* Adjust as needed */
+  margin-right: 10px;
+}
+
+.logo span {
+  font-size: 24px; /* Adjust as needed */
+  color: #333; /* Adjust as needed */
+}

@@ -1,0 +1,23 @@
+/* ============================= */
+/* Reset Styles */
+/* ============================= */
+body, p, ul, table {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* ============================= */
+/* Basic Styles */
+/* ============================= */
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f0f0f0;
+  padding-top: 60px; /* Adjust to make room for the fixed navbar */
+}
+
+

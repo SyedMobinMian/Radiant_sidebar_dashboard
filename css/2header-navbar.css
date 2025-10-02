@@ -1,0 +1,13 @@
+/* ============================= */
+/* Header and Navbar Styles */
+/* ============================= */
+header {
+  position: fixed; /* Make the header fixed */
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: #fff;
+  z-index: 1000; /* Ensure it sits above other content */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* Optional shadow for better visibility */
+  background: linear-gradient(to right, #004754, #bebd00);
+}
